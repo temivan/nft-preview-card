@@ -34,7 +34,7 @@ From the Frontend Mentor brief:
 
 ### Links
 
-- Solution URL: _coming soon_
+- Solution URL: [frontendmentor.io/solutions/nft-preview-card-i1Ud5ZYU0Y](https://www.frontendmentor.io/solutions/nft-preview-card-i1Ud5ZYU0Y)
 - Repository: [github.com/temivan/nft-preview-card](https://github.com/temivan/nft-preview-card)
 - Live Site URL: [temivan.github.io/nft-preview-card](https://temivan.github.io/nft-preview-card/)
 
