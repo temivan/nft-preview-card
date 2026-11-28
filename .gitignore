@@ -37,6 +37,3 @@ dist/
 # Logs
 *.log
 pnpm-debug.log*
-
-# Challenge starter files (reference only)
-nft-preview-card-guide/
