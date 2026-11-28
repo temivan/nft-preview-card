@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Variable.woff2") format("woff2");
+  font-weight: 300 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Design tokens from the style guide and Figma file. The default palette and
+   font stacks are cleared so only these tokens can be used. */
+@theme {
+  --color-*: initial;
+  --color-blue-950: hsl(217 54% 11%);
+  --color-blue-900: hsl(216 50% 16%);
+  --color-blue-800: hsl(215 32% 27%);
+  --color-blue-500: hsl(215 51% 70%);
+  --color-cyan-400: hsl(178 100% 50%);
+  --color-white: hsl(0 0% 100%);
+  --color-black: hsl(0 0% 0%);
+
+  --font-*: initial;
+  --font-sans: "Outfit", sans-serif;
+
+  /* Text presets from the Figma style guide. */
+  --text-preset-1: 1.375rem;
+  --text-preset-1--line-height: 1.25;
+  --text-preset-1--font-weight: 600;
+  --text-preset-2: 1.125rem;
+  --text-preset-2--line-height: 1.45;
+  --text-preset-2--font-weight: 300;
+  --text-preset-3-semibold: 1rem;
+  --text-preset-3-semibold--line-height: 1.25;
+  --text-preset-3-semibold--font-weight: 600;
+  --text-preset-3: 1rem;
+  --text-preset-3--line-height: 1.25;
+  --text-preset-3--font-weight: 400;
+
+  --radius-card: 0.9375rem;
+  --shadow-card: 0 1.5625rem 3.125rem hsl(0 0% 0% / 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-blue-950 font-sans text-blue-500 antialiased;
+  }
+}

@@ -1,2 +1,42 @@
+# Avoid accidental upload of the Sketch and Figma design files
+#####################################################
+## Please do not remove lines 5 and 6 - thanks! 🙂 ##
+#####################################################
+*.sketch
+*.fig
+
+# Avoid accidental XD upload if you convert the design file
+###############################################
+## Please do not remove line 12 - thanks! 🙂 ##
+###############################################
+*.xd
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*.local
+*.local
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+
+# Agent worktrees
+.claude/worktrees/
+
+# OS files
 .DS_Store
+
+# Logs
+*.log
+pnpm-debug.log*
+
+# Challenge starter files (reference only)
 nft-preview-card-guide/
