@@ -16,7 +16,7 @@ export function NftCard() {
           height={604}
         />
         <a
-          className="absolute inset-0 grid place-items-center rounded-lg bg-cyan-400/50 opacity-0"
+          className="absolute inset-0 grid place-items-center rounded-lg bg-cyan-400/50 opacity-0 focus-ring transition-opacity duration-300 hover:opacity-100 focus-visible:opacity-100 motion-reduce:transition-none"
           href="#view-equilibrium-3429"
         >
           <img src={viewIcon} alt="" width={48} height={48} />
@@ -26,7 +26,9 @@ export function NftCard() {
       <div className="flex flex-col gap-6">
         <div className="flex flex-col gap-4">
           <h1 className="text-preset-1 text-white">
-            <a href="#equilibrium-3429">Equilibrium #3429</a>
+            <a className="rounded-xs link-accent focus-ring" href="#equilibrium-3429">
+              Equilibrium #3429
+            </a>
           </h1>
           <p className="text-preset-2">Our Equilibrium collection promotes balance and calm.</p>
         </div>
@@ -50,7 +52,7 @@ export function NftCard() {
         />
         <p className="text-preset-3">
           Creation of{" "}
-          <a className="ml-1 text-white" href="#jules-wyvern">
+          <a className="ml-1 rounded-xs link-accent text-white focus-ring" href="#jules-wyvern">
             Jules Wyvern
           </a>
         </p>

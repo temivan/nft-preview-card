@@ -41,6 +41,18 @@
   --shadow-card: 0 1.5625rem 3.125rem hsl(0 0% 0% / 0.1);
 }
 
+/* Keyboard focus ring for the card's links. */
+@utility focus-ring {
+  &:focus-visible {
+    @apply outline-2 outline-offset-3 outline-cyan-400;
+  }
+}
+
+/* Text links turn cyan on hover and keyboard focus. */
+@utility link-accent {
+  @apply transition-colors duration-300 hover:text-cyan-400 focus-visible:text-cyan-400 motion-reduce:transition-none;
+}
+
 @layer base {
   body {
     @apply bg-blue-950 font-sans text-blue-500 antialiased;
